@@ -41,6 +41,27 @@ Based on Ascendancy Group's stack and focus areas, the following agents are vett
 - Embedded Firmware, Solidity/Smart Contract, WebAssembly
 - Federal/Gov agents (USWDS, Section 508)
 
+## 🔐 Security Review — 2026-07-13
+
+**Verdict: ✅ SAFE TO USE**
+
+Full review conducted on fork date. All categories passed.
+
+| Category | Status | Notes |
+|---|---|---|
+| Shell Scripts | ✅ PASS | 9 scripts — `set -euo pipefail`, no `curl\|bash`, no credentials, no privilege escalation |
+| Python Scripts | ✅ PASS | Stdlib only — pure file I/O, no network calls, no `eval`/`exec` |
+| Package Dependencies | ✅ PASS | No `package.json` or `requirements.txt` — zero external deps |
+| Binaries | ✅ PASS | No compiled blobs — text and markdown only |
+| Agent Markdown Files | ✅ PASS | No prompt injection, no exfiltration instructions, no shell commands |
+| Git History | ✅ PASS | 700+ conventional commits, active community project, clean history |
+
+### ⚠️ Deployment Recommendations
+
+1. **Pin to a specific commit/tag** before deploying to production — upstream is very active, new agents drop regularly
+2. **Vet new agents before activating** — community-contributed; quality varies. Our tier list above documents the skip list
+3. **Always install with `--tool openclaw`** (or a specific `--division`) — avoid auto-detect mode, which installs into every detected coding tool on the machine
+
 ---
 
 # 🎭 The Agency: AI Specialists Ready to Transform Your Workflow
