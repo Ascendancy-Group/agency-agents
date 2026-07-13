@@ -1,3 +1,48 @@
+# 🏗️ Ascendancy Group — Agency Agents
+
+> **This is Ascendancy Group's curated fork of [agency-agents](https://github.com/msitarzewski/agency-agents) by [@msitarzewski](https://github.com/msitarzewski).**
+> We maintain this fork to track upstream improvements while applying our own agent selection and security vetting.
+
+## Our Recommended Agents
+
+Based on Ascendancy Group's stack and focus areas, the following agents are vetted and recommended for use with OpenClaw and our coding tools:
+
+### 🟢 High Value — Recommended
+
+**Engineering:**
+- 🚀 Rapid Prototyper — fast POCs and MVPs
+- 👁️ Code Reviewer — PR quality gates
+- 🗄️ Database Optimizer — PostgreSQL/Supabase tuning
+- ⚡ Autonomous Optimization Architect — LLM routing + cost optimization
+- 🧬 Prompt Engineer — reliable AI behavior design
+- 🕸️ Multi-Agent Systems Architect — agent topology, trust, failure recovery
+- 💰 FinOps Engineer — cloud cost engineering
+- 💳 Payments & Billing Engineer — Stripe/webhook/subscription billing
+- 🔐 Identity & Access Engineer — OAuth/OIDC/SAML, SSO, RBAC
+- 🚨 Incident Response Commander — production incidents + post-mortems
+
+**Marketing:**
+- 🔍 SEO Specialist — organic search growth
+- 💼 LinkedIn Content Creator — B2B thought leadership
+- 📧 Email Marketing Strategist — lifecycle email + deliverability
+- 📣 PR & Communications Manager — press, reputation, crisis comms
+
+**Sales:**
+- 🎯 Outbound Strategist — signal-based prospecting
+- 🏹 Proposal Strategist — RFP/proposal writing
+
+### 🟡 Situational — Use When Needed
+- 🧭 Codebase Onboarding Engineer — onboarding devs to unfamiliar repos
+- 📚 Technical Writer — client-facing documentation
+- 🤝 Realtime Collaboration Engineer — CRDTs, conflict resolution, live sync
+
+### 🔴 Not Our Lane — Skip
+- China-market agents (WeChat, Baidu, Douyin, Bilibili, etc.)
+- Embedded Firmware, Solidity/Smart Contract, WebAssembly
+- Federal/Gov agents (USWDS, Section 508)
+
+---
+
 # 🎭 The Agency: AI Specialists Ready to Transform Your Workflow
 
 > **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
