@@ -12,7 +12,7 @@ supported agentic coding tools.
 - **[OpenCode](#opencode)** — `.md` agent files in `opencode/`
 - **[OpenClaw](#openclaw)** — `SOUL.md` + `AGENTS.md` + `IDENTITY.md` workspaces
 - **[Cursor](#cursor)** — `.mdc` rule files in `cursor/`
-- **[Aider](#aider)** — `CONVENTIONS.md` in `aider/`
+- **[Aider](#aider)** — `CONVENTIONS.md` roster index in `aider/`
 - **[Windsurf](#windsurf)** — `.windsurfrules` in `windsurf/`
 - **[Kimi Code](#kimi-code)** — YAML agent specs in `kimi/`
 - **[Qwen Code](#qwen-code)** — project-scoped `.md` SubAgents in `.qwen/agents/`
@@ -20,6 +20,9 @@ supported agentic coding tools.
 - **[Mistral Vibe](vibe/README.md)** — `.toml` agents + prompt files generated in `vibe/`
 - **Osaurus** -- `SKILL.md` skills generated in `osaurus/`
 - **[Hermes](hermes/README.md)** -- lazy-router plugin generated in `hermes/`
+- **[DeepSeek Harness](#deepseek-harness)** — `SKILL.md` skills in `dsh/`, installed to `~/.dsh/skills/`
+- **[Trae](#trae)** — `SKILL.md` skills in `trae/`, installed to `~/.trae/skills/`
+- **[MiniMax Code](#minimax-code)** — `SKILL.md` skills in `mcode/`, installed to `~/.minimax/skills/`
 
 ## Quick Install
 
@@ -171,8 +174,10 @@ See [cursor/README.md](cursor/README.md) for details.
 
 ## Aider
 
-All agents are consolidated into a single `CONVENTIONS.md` file that Aider
-reads automatically when present in your project root.
+`CONVENTIONS.md` is the roster index — name, description, and the path to each
+agent's full instructions. Aider keeps a conventions file in context for the
+whole session, so the file lists the agents instead of inlining a million
+tokens of them.
 
 ```bash
 cd /your/project && /path/to/agency-agents/scripts/install.sh --tool aider
@@ -262,3 +267,51 @@ directly, run the converter before installing from a fresh clone:
 ```
 
 See [codex/README.md](codex/README.md) for details.
+
+---
+
+## DeepSeek Harness
+
+Each agent becomes a DeepSeek Harness (DSH) skill — a `SKILL.md` prefixed with
+`agency-` — installed to `~/.dsh/skills/` (override with `DSH_HOME`). For
+project-scoped skills, run the installer from your project root with
+`DSH_SKILLS_DIR=.dsh/skills`.
+
+```bash
+./scripts/convert.sh --tool dsh
+./scripts/install.sh --tool dsh
+```
+
+See [dsh/README.md](dsh/README.md) for details.
+
+---
+
+## Trae
+
+Each agent becomes a Trae skill, `agency-<slug>/SKILL.md`,
+installed to `~/.trae/skills/` (or `~/.trae-cn/skills/` when only `~/.trae-cn`
+exists). For project-scoped skills, run the installer by its full path from
+your project root with `TRAE_SKILLS_DIR=.trae/skills`.
+
+```bash
+./scripts/convert.sh --tool trae
+./scripts/install.sh --tool trae
+```
+
+See [trae/README.md](trae/README.md) for details.
+
+---
+
+## MiniMax Code
+
+Each agent becomes a MiniMax Code skill, `agency-<slug>/SKILL.md`,
+installed to `${MINIMAX_DATA_DIR:-~/.minimax}/skills/`. For
+project-scoped skills, run the installer by its full path from your project root
+with `--path .minimax/skills`.
+
+```bash
+./scripts/convert.sh --tool mcode
+./scripts/install.sh --tool mcode
+```
+
+See [mcode/README.md](mcode/README.md) for details.
